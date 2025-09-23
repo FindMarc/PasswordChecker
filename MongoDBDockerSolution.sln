@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoDBConnectorLib", "MongoDBConnectorLib\MongoDBConnectorLib.csproj", "{27E44CCD-47DC-46B8-9843-CB5B056681C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoDBConnectorTests", "MongoDBConnectorTests\MongoDBConnectorTests.csproj", "{ACA77F0E-7889-42C3-93B5-2144FB621B92}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|x64.Build.0 = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Debug|x86.Build.0 = Debug|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|x64.ActiveCfg = Release|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|x64.Build.0 = Release|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|x86.ActiveCfg = Release|Any CPU
+		{27E44CCD-47DC-46B8-9843-CB5B056681C6}.Release|x86.Build.0 = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|x64.Build.0 = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Debug|x86.Build.0 = Debug|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|x64.ActiveCfg = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|x64.Build.0 = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|x86.ActiveCfg = Release|Any CPU
+		{ACA77F0E-7889-42C3-93B5-2144FB621B92}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
