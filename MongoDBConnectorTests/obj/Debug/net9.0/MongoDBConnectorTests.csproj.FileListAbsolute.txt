@@ -106,3 +106,4 @@
 /Users/fletcherperry/Documents/GitHub/MongoDBDockerSolution/MongoDBConnectorTests/obj/Debug/net9.0/MongoDBConnectorTests.pdb
 /Users/fletcherperry/Documents/GitHub/MongoDBDockerSolution/MongoDBConnectorTests/obj/Debug/net9.0/MongoDBConnectorTests.genruntimeconfig.cache
 /Users/fletcherperry/Documents/GitHub/MongoDBDockerSolution/MongoDBConnectorTests/obj/Debug/net9.0/ref/MongoDBConnectorTests.dll
+/Users/fletcherperry/Documents/GitHub/MongoDBDockerSolution/MongoDBConnectorTests/obj/Debug/net9.0/MongoDBConnectorTests.sourcelink.json

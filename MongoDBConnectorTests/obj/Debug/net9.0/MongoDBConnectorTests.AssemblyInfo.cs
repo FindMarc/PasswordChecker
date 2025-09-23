@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MongoDBConnectorTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d59da67cf82bec4318118fd993d7f5042283d24")]
 [assembly: System.Reflection.AssemblyProductAttribute("MongoDBConnectorTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MongoDBConnectorTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
